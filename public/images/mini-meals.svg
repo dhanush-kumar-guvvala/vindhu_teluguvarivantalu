@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f5f0e6" stroke="#d4af37" stroke-width="2"/>
+  <circle cx="200" cy="140" r="48" fill="#8b1538" opacity="0.15"/>
+  <text x="200" y="250" text-anchor="middle" font-size="14" fill="#3d3d3d" opacity="0.5">Photo</text>
+</svg>

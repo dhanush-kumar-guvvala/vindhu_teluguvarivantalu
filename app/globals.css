@@ -1,26 +1,78 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #faf8f3;
+  --foreground: #2d2d2d;
+  --maroon: #8b1538;
+  --gold: #d4af37;
+  --cream: #f5f0e6;
+  --offer: #e85d04;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-sans: var(--font-body);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* RSVP-style cards: double gold border */
+.rsvp-card {
+  @apply rounded-sm border-2 border-[#d4af37] bg-[#fffcf7] shadow-[0_4px_24px_rgba(92,10,26,0.06)];
+  box-shadow:
+    0 0 0 1px rgba(212, 175, 55, 0.35),
+    0 4px 24px rgba(92, 10, 26, 0.06);
+}
+
+.rsvp-btn {
+  @apply inline-flex min-h-[48px] min-w-[44px] items-center justify-center rounded-sm border-2 px-6 py-3 text-center text-base font-semibold transition-all duration-200;
+}
+
+.offer-deck-card {
+  box-shadow: 4px 8px 24px rgba(45, 45, 45, 0.12);
+}
+
+/* Subtle kolam / texture */
+.kolam-pattern {
+  background-image: radial-gradient(circle at 1px 1px, rgba(212, 175, 55, 0.12) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.floating-icon {
+  position: absolute;
+  animation: floaty 8s ease-in-out infinite;
+}
+
+.floating-icon:nth-child(2) {
+  animation-delay: -2s;
+}
+.floating-icon:nth-child(3) {
+  animation-delay: -4s;
+}
+.floating-icon:nth-child(4) {
+  animation-delay: -1s;
+}
+.floating-icon:nth-child(5) {
+  animation-delay: -3s;
+}
+
+@keyframes floaty {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+/* Horizontal scroll hint on touch devices */
+@media (max-width: 1023px) {
+  [aria-label="Menu categories — horizontal scroll"] {
+    scroll-padding-inline: 1rem;
+  }
 }

@@ -1,0 +1,495 @@
+{
+  "site": {
+    "restaurantName": "Vindhu",
+    "tagline": "Authentic South Indian flavours, served with warmth.",
+    "heroImageUrl": "/hero.svg",
+    "logoUrl": "/logo.svg",
+    "address": "12 Temple Street, Gudivada, Andhra Pradesh, India",
+    "phone": "+91 44 2345 6789",
+    "email": "hello@vindhu.in",
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15307.299929644165!2d80.97433084742958!3d16.433712748794935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a361b272b15777f%3A0xdff2b8e36f6d828!2sVINDU%20Telugu%20vari%20Vantillu!5e0!3m2!1sen!2sin!4v1774783495854!5m2!1sen!2sin",
+    "zomatoOrderUrl": "https://www.zomato.com/",
+    "swiggyOrderUrl": "https://www.swiggy.com/"
+  },
+  "ambienceGallery": [
+    {
+      "id": "amb-1",
+      "imageUrl": "https://images.pexels.com/photos/1307698/pexels-photo-1307698.jpeg",
+      "caption": "Welcoming entrance",
+      "alt": "Restaurant entrance with warm lighting"
+    },
+    {
+      "id": "amb-2",
+      "imageUrl": "https://images.pexels.com/photos/1579739/pexels-photo-1579739.jpeg",
+      "caption": "Dining hall",
+      "alt": "Spacious dining area with tables"
+    },
+    {
+      "id": "amb-3",
+      "imageUrl": "https://images.pexels.com/photos/2883049/pexels-photo-2883049.jpeg",
+      "caption": "Family seating",
+      "alt": "Comfortable seating for families"
+    },
+    {
+      "id": "amb-4",
+      "imageUrl": "https://images.pexels.com/photos/225229/pexels-photo-225229.jpeg",
+      "caption": "Traditional decor",
+      "alt": "Traditional Indian restaurant interior details"
+    },
+    {
+      "id": "amb-5",
+      "imageUrl": "https://images.pexels.com/photos/2291367/pexels-photo-2291367.jpeg",
+      "caption": "Banquet corner",
+      "alt": "Banquet-style dining corner"
+    },
+    {
+      "id": "amb-6",
+      "imageUrl": "https://images.pexels.com/photos/239975/pexels-photo-239975.jpeg",
+      "caption": "Open kitchen view",
+      "alt": "View towards kitchen and service area"
+    },
+    {
+      "id": "amb-7",
+      "imageUrl": "https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg",
+      "caption": "Table setting",
+      "alt": "Elegant table setting with cutlery"
+    },
+    {
+      "id": "amb-8",
+      "imageUrl": "https://images.pexels.com/photos/941861/pexels-photo-941861.jpeg",
+      "caption": "Evening ambience",
+      "alt": "Restaurant interior in evening light"
+    },
+    {
+      "id": "amb-9",
+      "imageUrl": "https://images.pexels.com/photos/67468/pexels-photo-67468.jpeg",
+      "caption": "Outdoor seating",
+      "alt": "Outdoor or semi-outdoor dining space"
+    },
+    {
+      "id": "amb-10",
+      "imageUrl": "https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg",
+      "caption": "Celebration space",
+      "alt": "Area suitable for gatherings and celebrations"
+    }
+  ],
+  "specialOffers": [
+    {
+      "cardNumber": 1,
+      "name": "Ghee Idli",
+      "quantity": "2 pcs",
+      "regularPrice": 80,
+      "offerPrice": 60,
+      "imageUrl": "https://images.pexels.com/photos/1437267/pexels-photo-1437267.jpeg",
+      "description": "Soft idlis with ghee and podi"
+    },
+    {
+      "cardNumber": 2,
+      "name": "Filter Coffee Combo",
+      "quantity": "1 tumbler + 1 vadai",
+      "regularPrice": 120,
+      "offerPrice": 99,
+      "imageUrl": "https://images.pexels.com/photos/1785945/pexels-photo-1785945.jpeg",
+      "description": "Traditional decoction coffee with crisp medu vadai"
+    },
+    {
+      "cardNumber": 3,
+      "name": "Mini Meals",
+      "quantity": "1 plate",
+      "regularPrice": 220,
+      "offerPrice": 189,
+      "imageUrl": "https://images.pexels.com/photos/6027508/pexels-photo-6027508.jpeg",
+      "description": "Rice, sambar, rasam, poriyal, pickle, and sweet"
+    },
+    {
+      "cardNumber": 4,
+      "name": "Breakfast Saver Combo",
+      "quantity": "1 dosa + 1 idli + coffee",
+      "regularPrice": 190,
+      "offerPrice": 160,
+      "imageUrl": "https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg",
+      "description": "Perfect South Indian start to your day"
+    },
+    {
+      "cardNumber": 5,
+      "name": "Evening Tiffin Platter",
+      "quantity": "3 mini tiffins",
+      "regularPrice": 210,
+      "offerPrice": 180,
+      "imageUrl": "https://images.pexels.com/photos/4109236/pexels-photo-4109236.jpeg",
+      "description": "Chef’s selection of popular evening tiffins"
+    }
+  ],
+  "categories": [
+    {
+      "id": "breakfast",
+      "categoryName": "Breakfast",
+      "subCategory": "Tiffins",
+      "items": [
+        {
+          "id": "masala-dosa",
+          "name": "Masala Dosa",
+          "quantity": "1 plate",
+          "normalPrice": 90,
+          "todayPrice": 80,
+          "imageUrl": "https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg"
+        },
+        {
+          "id": "pongal",
+          "name": "Ven Pongal",
+          "quantity": "1 plate",
+          "normalPrice": 70,
+          "todayPrice": 70,
+          "imageUrl": "https://images.pexels.com/photos/1438672/pexels-photo-1438672.jpeg"
+        },
+        {
+          "id": "idli-vada",
+          "name": "Idli Vada Combo",
+          "quantity": "2 idli + 1 vada",
+          "normalPrice": 85,
+          "todayPrice": 75,
+          "imageUrl": "https://images.pexels.com/photos/724215/pexels-photo-724215.jpeg"
+        },
+        {
+          "id": "plain-idli",
+          "name": "Plain Idli",
+          "quantity": "2 pcs",
+          "normalPrice": 40,
+          "todayPrice": 40,
+          "imageUrl": "https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg"
+        },
+        {
+          "id": "medu-vada",
+          "name": "Medu Vada",
+          "quantity": "2 pcs",
+          "normalPrice": 55,
+          "todayPrice": 50,
+          "imageUrl": "https://images.pexels.com/photos/4109236/pexels-photo-4109236.jpeg"
+        },
+        {
+          "id": "rava-dosa",
+          "name": "Rava Dosa",
+          "quantity": "1 plate",
+          "normalPrice": 100,
+          "todayPrice": 95,
+          "imageUrl": "https://images.pexels.com/photos/1437267/pexels-photo-1437267.jpeg"
+        },
+        {
+          "id": "onion-uthappam",
+          "name": "Onion Uthappam",
+          "quantity": "1 plate",
+          "normalPrice": 95,
+          "todayPrice": 90,
+          "imageUrl": "https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg"
+        },
+        {
+          "id": "ghee-roast",
+          "name": "Ghee Roast Dosa",
+          "quantity": "1 plate",
+          "normalPrice": 120,
+          "todayPrice": 110,
+          "imageUrl": "https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg"
+        },
+        {
+          "id": "set-dosa",
+          "name": "Set Dosa",
+          "quantity": "3 pcs",
+          "normalPrice": 85,
+          "todayPrice": 80,
+          "imageUrl": "https://images.pexels.com/photos/4109236/pexels-photo-4109236.jpeg"
+        },
+        {
+          "id": "kesari-bath",
+          "name": "Kesari Bath",
+          "quantity": "1 bowl",
+          "normalPrice": 60,
+          "todayPrice": 60,
+          "imageUrl": "https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "meals",
+      "categoryName": "Meals",
+      "subCategory": "South Indian Thali",
+      "items": [
+        {
+          "id": "south-meals",
+          "name": "South Indian Meals",
+          "quantity": "Unlimited (veg)",
+          "normalPrice": 280,
+          "todayPrice": 260,
+          "imageUrl": "https://images.pexels.com/photos/6027508/pexels-photo-6027508.jpeg"
+        },
+        {
+          "id": "curd-rice",
+          "name": "Curd Rice",
+          "quantity": "1 bowl",
+          "normalPrice": 90,
+          "todayPrice": 90,
+          "imageUrl": "https://images.pexels.com/photos/4109236/pexels-photo-4109236.jpeg"
+        },
+        {
+          "id": "sambar-rice",
+          "name": "Sambar Rice",
+          "quantity": "1 plate",
+          "normalPrice": 110,
+          "todayPrice": 105,
+          "imageUrl": "https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg"
+        },
+        {
+          "id": "rasam-rice",
+          "name": "Rasam Rice",
+          "quantity": "1 plate",
+          "normalPrice": 95,
+          "todayPrice": 90,
+          "imageUrl": "https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg"
+        },
+        {
+          "id": "lemon-rice",
+          "name": "Lemon Rice",
+          "quantity": "1 plate",
+          "normalPrice": 100,
+          "todayPrice": 95,
+          "imageUrl": "https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg"
+        },
+        {
+          "id": "tamarind-rice",
+          "name": "Tamarind Rice (Puliyodarai)",
+          "quantity": "1 plate",
+          "normalPrice": 105,
+          "todayPrice": 100,
+          "imageUrl": "https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg"
+        },
+        {
+          "id": "curd-sevai",
+          "name": "Curd Sevai",
+          "quantity": "1 plate",
+          "normalPrice": 110,
+          "todayPrice": 110,
+          "imageUrl": "https://images.pexels.com/photos/6027508/pexels-photo-6027508.jpeg"
+        },
+        {
+          "id": "bisibelebath",
+          "name": "Bisi Bele Bath",
+          "quantity": "1 plate",
+          "normalPrice": 130,
+          "todayPrice": 120,
+          "imageUrl": "https://images.pexels.com/photos/6027508/pexels-photo-6027508.jpeg"
+        },
+        {
+          "id": "thayir-saadham",
+          "name": "Thayir Saadham Deluxe",
+          "quantity": "1 plate",
+          "normalPrice": 120,
+          "todayPrice": 115,
+          "imageUrl": "https://images.pexels.com/photos/6027508/pexels-photo-6027508.jpeg"
+        },
+        {
+          "id": "mini-meals-veg",
+          "name": "Mini Meals (Veg)",
+          "quantity": "1 plate",
+          "normalPrice": 220,
+          "todayPrice": 210,
+          "imageUrl": "https://images.pexels.com/photos/6027508/pexels-photo-6027508.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "tiffins",
+      "categoryName": "Evening Tiffins",
+      "subCategory": "Snacks & Light Bites",
+      "items": [
+        {
+          "id": "methu-vada-plate",
+          "name": "Medu Vada Plate",
+          "quantity": "3 pcs",
+          "normalPrice": 75,
+          "todayPrice": 70,
+          "imageUrl": "https://images.pexels.com/photos/4109236/pexels-photo-4109236.jpeg"
+        },
+        {
+          "id": "mysore-bonda",
+          "name": "Mysore Bonda",
+          "quantity": "4 pcs",
+          "normalPrice": 80,
+          "todayPrice": 75,
+          "imageUrl": "https://images.pexels.com/photos/4109236/pexels-photo-4109236.jpeg"
+        },
+        {
+          "id": "podi-idli",
+          "name": "Podi Idli",
+          "quantity": "4 mini idlis",
+          "normalPrice": 70,
+          "todayPrice": 65,
+          "imageUrl": "https://images.pexels.com/photos/724215/pexels-photo-724215.jpeg"
+        },
+        {
+          "id": "uttapam-veggie",
+          "name": "Vegetable Uthappam",
+          "quantity": "1 plate",
+          "normalPrice": 100,
+          "todayPrice": 95,
+          "imageUrl": "https://images.pexels.com/photos/1437267/pexels-photo-1437267.jpeg"
+        },
+        {
+          "id": "paniyaram",
+          "name": "Kuzhi Paniyaram",
+          "quantity": "6 pcs",
+          "normalPrice": 95,
+          "todayPrice": 90,
+          "imageUrl": "https://images.pexels.com/photos/4109236/pexels-photo-4109236.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "biryani",
+      "categoryName": "Rice & Biryani",
+      "subCategory": "Special Rice Dishes",
+      "items": [
+        {
+          "id": "veg-biryani",
+          "name": "Veg Biryani",
+          "quantity": "1 plate",
+          "normalPrice": 180,
+          "todayPrice": 170,
+          "imageUrl": "https://images.pexels.com/photos/4109239/pexels-photo-4109239.jpeg"
+        },
+        {
+          "id": "hyderabadi-dum-veg",
+          "name": "Hyderabadi Dum Veg Rice",
+          "quantity": "1 plate",
+          "normalPrice": 190,
+          "todayPrice": 180,
+          "imageUrl": "https://images.pexels.com/photos/4109239/pexels-photo-4109239.jpeg"
+        },
+        {
+          "id": "ghee-rice",
+          "name": "Ghee Rice",
+          "quantity": "1 plate",
+          "normalPrice": 150,
+          "todayPrice": 145,
+          "imageUrl": "https://images.pexels.com/photos/4109239/pexels-photo-4109239.jpeg"
+        },
+        {
+          "id": "pulao-veg",
+          "name": "Vegetable Pulao",
+          "quantity": "1 plate",
+          "normalPrice": 160,
+          "todayPrice": 155,
+          "imageUrl": "https://images.pexels.com/photos/4109239/pexels-photo-4109239.jpeg"
+        },
+        {
+          "id": "curd-rice-deluxe",
+          "name": "Curd Rice with Pickle & Fryums",
+          "quantity": "1 plate",
+          "normalPrice": 120,
+          "todayPrice": 115,
+          "imageUrl": "https://images.pexels.com/photos/6027508/pexels-photo-6027508.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "beverages",
+      "categoryName": "Beverages",
+      "subCategory": "Hot & Cold",
+      "items": [
+        {
+          "id": "filter-coffee",
+          "name": "Filter Coffee",
+          "quantity": "1 tumbler",
+          "normalPrice": 45,
+          "todayPrice": 40,
+          "imageUrl": "https://images.pexels.com/photos/1785945/pexels-photo-1785945.jpeg"
+        },
+        {
+          "id": "buttermilk",
+          "name": "Neer Mor",
+          "quantity": "1 glass",
+          "normalPrice": 40,
+          "todayPrice": 40,
+          "imageUrl": "https://images.pexels.com/photos/5930962/pexels-photo-5930962.jpeg"
+        },
+        {
+          "id": "sukku-kaapi",
+          "name": "Sukku Kaapi",
+          "quantity": "1 tumbler",
+          "normalPrice": 55,
+          "todayPrice": 50,
+          "imageUrl": "https://images.pexels.com/photos/1785945/pexels-photo-1785945.jpeg"
+        },
+        {
+          "id": "badam-milk",
+          "name": "Badam Milk (Hot)",
+          "quantity": "1 glass",
+          "normalPrice": 70,
+          "todayPrice": 65,
+          "imageUrl": "https://images.pexels.com/photos/5930962/pexels-photo-5930962.jpeg"
+        },
+        {
+          "id": "rose-milk",
+          "name": "Rose Milk",
+          "quantity": "1 glass",
+          "normalPrice": 60,
+          "todayPrice": 60,
+          "imageUrl": "https://images.pexels.com/photos/5930962/pexels-photo-5930962.jpeg"
+        },
+        {
+          "id": "lemon-soda",
+          "name": "Masala Lemon Soda",
+          "quantity": "1 glass",
+          "normalPrice": 50,
+          "todayPrice": 50,
+          "imageUrl": "https://images.pexels.com/photos/5930962/pexels-photo-5930962.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "categoryName": "Desserts",
+      "subCategory": "Traditional Sweets",
+      "items": [
+        {
+          "id": "payasam",
+          "name": "Pal Payasam",
+          "quantity": "1 bowl",
+          "normalPrice": 80,
+          "todayPrice": 80,
+          "imageUrl": "https://images.pexels.com/photos/4109228/pexels-photo-4109228.jpeg"
+        },
+        {
+          "id": "gulab-jamun",
+          "name": "Gulab Jamun",
+          "quantity": "2 pcs",
+          "normalPrice": 70,
+          "todayPrice": 65,
+          "imageUrl": "https://images.pexels.com/photos/4109228/pexels-photo-4109228.jpeg"
+        },
+        {
+          "id": "rava-kesari",
+          "name": "Rava Kesari",
+          "quantity": "1 bowl",
+          "normalPrice": 70,
+          "todayPrice": 70,
+          "imageUrl": "https://images.pexels.com/photos/4109228/pexels-photo-4109228.jpeg"
+        },
+        {
+          "id": "boondi-ladoo",
+          "name": "Boondi Ladoo",
+          "quantity": "2 pcs",
+          "normalPrice": 60,
+          "todayPrice": 60,
+          "imageUrl": "https://images.pexels.com/photos/4109228/pexels-photo-4109228.jpeg"
+        },
+        {
+          "id": "mysore-pak",
+          "name": "Mysore Pak",
+          "quantity": "2 pcs",
+          "normalPrice": 80,
+          "todayPrice": 75,
+          "imageUrl": "https://images.pexels.com/photos/4109228/pexels-photo-4109228.jpeg"
+        }
+      ]
+    }
+  ]
+}
