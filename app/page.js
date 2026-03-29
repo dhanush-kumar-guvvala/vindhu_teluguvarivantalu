@@ -16,9 +16,9 @@ export default function HomePage() {
       <Header site={site} activePath="/" />
       <main id="main-content" className="flex-1">
         <Hero heroImageUrl={site.heroImageUrl} restaurantName={site.restaurantName} />
-        <AmbienceGallery items={ambienceGallery} />
         <HomeIntro site={site} />
         <QuickLinksSection site={site} />
+        <AmbienceGallery items={ambienceGallery} />
       </main>
       <Footer site={site} />
     </>
